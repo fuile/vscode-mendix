@@ -77,7 +77,7 @@ Search for widgetXml in VS Code settings to modify the following options:
 | Setting | Default | Description |
 | --- | --- | --- |
 | `widgetXml.visualizer.autoOpen` | `false` | Automatically open the side preview when opening or switching to a Mendix Widget XML |
-| `widgetXml.namespace.xmlns` | `http://www.mendix.com/widget/1.0/` | Namespace used to identify Mendix Widget XML |
+| `widgetXml.namespace.xmlns` | [xmlns](http://www.mendix.com/widget/1.0/) | Namespace used to identify Mendix Widget XML |
 | `widgetXml.format.collapseContent` | `true` | Collapse plain text content into a single line when formatting |
 | `widgetXml.format.spaceBeforeSelfClosing` | `false` | Controls whether a space is kept before the / in self-closing tags |
 | `widgetXml.format.forceSelfClosingEmptyTag` | `false` | Whether to force empty tags to be formatted as self-closing tags |
@@ -107,4 +107,6 @@ Issues and Pull Requests are welcome.
 
 ## License
 
-[MIT](./LICENSE.txt) © [Jared Yan]
+Copyright © [yanhuaiwen]. All rights reserved.
+
+Licensed under the [MIT](./LICENSE.txt) license.
